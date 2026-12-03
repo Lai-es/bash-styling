@@ -276,7 +276,7 @@ print_step_time() { #wrapper for time since last step
 
 # ========================== Aliases ================================
 if [[ ${EZA_AVAILABLE:-false} == true ]]; then
-    alias ls='eza -lh --no-quotes --group-directories-first'
+    alias ls='eza -l --no-quotes --group-directories-first --icons --sort ext --git'
 else
     alias ls='ls -lhX --group-directories-first --color=auto'
 fi

@@ -36,9 +36,9 @@ It supports either `curl` or `wget` for downloads.
 
 The startup package check looks for these commands:
 
-`lolcat`, `figlet`, `boxes`, `fortune`, `cowsay`, `eza`, `zoxide`, `tput`.
+[`lolcat`](https://github.com/busyloop/lolcat), [`figlet`](https://github.com/cmatsuoka/figlet), [`boxes`](https://github.com/ascii-boxes/boxes), [`fortune`](https://github.com/shlomif/fortune-mod), [`cowsay`](https://github.com/piuccio/cowsay), [`eza`](https://github.com/eza-community/eza), [`zoxide`](https://github.com/ajeetdsouza/zoxide), `tput`.
 
-Missing commands are reported when Bash starts, along with a hint to install
+Missing commands are reported when Bash starts, along with a prompt to install
 the unavailable packages.
 
 To skip the startup package checks, source the library with `-q` or
@@ -90,22 +90,22 @@ without the optional `boxes` package.
 
 ### Aliases and helpers
 
-Alias   | Name origin               | Usage         
-------- | ------------------------- | -----------------
-`ls`    | List directory contents   | Lists files in a long, human-readable format, grouping directories first. Uses `eza` when available and falls back to GNU `ls`.
-`pwd`     | Print working directory         | Prints the path of the current directory.
-`..`    | Parent directory          | Changes to the parent directory and lists its contents.
-`...`   | Two parent directories up | Changes two levels up and lists the contents.
-`sl`    | Typo-resistant `ls`       | Runs `ls`.
-`clear` | Clear the terminal        | Clears the terminal; when `figlet` and `lolcat` are available, also prints "Clear!" with styling. 
-`cl`    | Clear and list            | Clears the terminal, adds a blank line, and lists the current directory.
-`lsa`   | List all                  | Lists all files, including hidden files except `.` and `..`.
-`lc`    | Line count                | Counts lines from files or standard input.    
-`fc`	| File count				| Counts files in the current directory
-`c`     | Clear                     | Clears the terminal.
-`mv`    | Move                      | Runs `mv` in verbose mode and prompts before overwriting.    
-`cp`    | Copy                      | Runs `cp` in verbose mode and prompts before overwriting.    
-`cdl`   | cd and ls                 | Changes to the specified directory and lists its contents.                                                                         
+Alias   | Usage         
+------- | -----------------
+`ls`    | Lists files in a long, human-readable format, grouping directories first. Uses `eza` when available and falls back to GNU `ls`.
+`pwd`           | Prints the path of the current directory.
+`..`    | Changes to the parent directory and lists its contents.
+`...`   | Changes two levels up and lists the contents.
+`sl`    | Runs `ls`.
+`clear` | Clears the terminal; when `figlet` and `lolcat` are available, also prints "Clear!" with styling. 
+`cl`    | Clears the terminal, adds a blank line, and lists the current directory.
+`lsa`   | Lists all files, including hidden files except `.` and `..`.
+`lc`    | Counts lines from files or standard input.    
+`fc`	| Counts files in the current directory
+`c`     | Clears the terminal.
+`mv`    | Runs `mv` in verbose mode and prompts before overwriting.    
+`cp`    | Runs `cp` in verbose mode and prompts before overwriting.    
+`cdl`   | Changes to the specified directory and lists its contents.                                                                         
     
 
 ## Testing
